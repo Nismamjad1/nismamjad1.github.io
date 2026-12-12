@@ -3,990 +3,526 @@
 
 <head>
   <meta charset="UTF-8">
-  <meta http-equiv="X-UA-Compatible" content="IE=edge">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Nisma Amjad - Research Engineer</title>
+  <title>Nisma Amjad, AI engineer for medical imaging</title>
+  <meta name="description" content="Nisma Amjad is an AI engineer at Gustave Roussy in Paris, building AI for cancer imaging, edge devices and robotics.">
+  <meta property="og:title" content="Nisma Amjad, AI engineer for medical imaging">
+  <meta property="og:description" content="AI for cancer imaging, edge devices and robotics. Gustave Roussy, Paris.">
+  <link rel="icon" href="./assets/images/logo.ico">
 
-  <!--
-    - favicon
-  -->
-  <link rel="shortcut icon" href="./assets/images/logo.ico" type="image/x-icon">
-
-  <!--
-    - custom css link
-  -->
-  <link rel="stylesheet" href="./assets/css/style.css">
-
-  <!--
-    - google font link
-  -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,500;12..96,600;12..96,700&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,500;1,8..60,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./assets/css/site.css">
 </head>
 
 <body>
 
-  <!--
-    - #MAIN
-  -->
+  <a class="skip-link" href="#now">Skip to content</a>
+
+  <header class="hero" id="top">
+
+    <nav class="nav" aria-label="Main">
+      <a class="nav-name" href="#top">Nisma Amjad</a>
+      <ul class="nav-links">
+        <li><a href="#work">Work</a></li>
+        <li><a href="#experience">Experience</a></li>
+        <li><a href="#publications">Publications</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+
+    <div class="hero-grid">
+
+      <div class="hero-text">
+        <h1 class="hero-name">Nisma<br>Amjad</h1>
+        <p class="hero-lead">
+          I build AI that reads medical images. I grew up in Gilgit, in the mountains of northern Pakistan,
+          where specialist cancer care is hard to reach, and I want these tools to reach places like it.
+        </p>
+        <p class="hero-role">AI engineer at Gustave Roussy, Paris</p>
+        <ul class="hero-links">
+          <li><a href="mailto:nisma.amjad@gmail.com">Email</a></li>
+          <li><a href="https://github.com/Nismamjad1" target="_blank" rel="noopener">GitHub</a></li>
+          <li><a href="https://www.linkedin.com/in/nisma-amjad" target="_blank" rel="noopener">LinkedIn</a></li>
+        </ul>
+      </div>
+
+      <figure class="scope">
+        <canvas class="scope-canvas" data-scope aria-hidden="true"></canvas>
+        <figcaption class="scope-controls">
+          <p class="scope-readout">Muscle activity <output data-level>0%</output></p>
+          <button class="scope-button" type="button" data-contract>Hold to contract</button>
+          <p class="scope-note">Move over the panel or hold the button. The trace is a simulated muscle signal (EMG), and the arm moves with it, the way my EMG and EEG projects turn body signals into robot motion.</p>
+        </figcaption>
+      </figure>
+
+    </div>
+
+    <aside class="recent" aria-labelledby="recent-title">
+        <h2 class="recent-title" id="recent-title">Recently</h2>
+        <ul class="recent-list">
+          <li>
+            <span class="recent-when">Dec 2026</span>
+            <a href="#work">Top 5 team at AI Health Hack 2 with Continuum, a voice companion for older adults</a>
+          </li>
+          <li>
+            <span class="recent-when">2026</span>
+            <a href="#work">Google Summer of Code contributor with CERN-HSF, bringing GPU inference to SOFIE</a>
+          </li>
+          <li>
+            <span class="recent-when">2026</span>
+            <a href="#publications">Yomix, our tool for exploring omics data, published in <i>Bioinformatics</i></a>
+          </li>
+          <li>
+            <span class="recent-when">Mar 2026</span>
+            <a href="#now">Joined Gustave Roussy as an AI engineer, working on CT and genomics</a>
+          </li>
+        </ul>
+    </aside>
+
+  </header>
+
 
   <main>
 
-    <!--
-      - #SIDEBAR
-    -->
-
-    <aside class="sidebar" data-sidebar>
-
-      <div class="sidebar-info">
-
-        <figure class="avatar-box">
-          <img src="./assets/images/nisma.jpg" alt="Nisma Amjad" width="80">
-        </figure>
-
-        <div class="info-content">
-          <h1 class="name" title="Nisma Amjad">Nisma Amjad</h1>
-
-          <p class="title">Medical Image Analysis</p>
-          <p class="title"> Digital Pathology</p>
-        </div>
-
-        <button class="info_more-btn" data-sidebar-btn>
-          <span>Show more</span>
-
-          <ion-icon name="chevron-down"></ion-icon>
-        </button>
-
+    <section class="section" id="now" aria-labelledby="now-title">
+      <h2 class="section-title" id="now-title">Right now</h2>
+      <div class="section-body prose">
+        <p>
+          At Gustave Roussy, one of Europe's leading cancer centres, I use CT scans and genomic data to understand the tumour
+          microenvironment: the cells and signals around a tumour that shape how it grows and responds to treatment.
+          I adapt foundation models such as CT-FM, FMCIB, TAP-CT, FlexiCT, scGPT and COMPASS, combining them with contrastive
+          learning, attention-based fusion and LoRA fine-tuning.
+        </p>
+        <p>
+          On the side, I'm modelling muscle signals (EMG) for a NeurIPS challenge and using them to steer robots and
+          drones in Gazebo simulation.
+        </p>
+        <p>
+          Before this, I spent two years at ISIR (Sorbonne Université) and Institut Curie, where I co-developed
+          <a href="https://github.com/perrin-isir/yomix" target="_blank" rel="noopener">Yomix</a>, an open-source tool
+          for exploring omics data, now published in <i>Bioinformatics</i>.
+        </p>
       </div>
+    </section>
 
-      <div class="sidebar-info_more">
 
-	<div class="separator"></div>
+    <section class="section" id="work" aria-labelledby="work-title">
+      <h2 class="section-title" id="work-title">Selected work</h2>
 
-        <ul class="social-list">
+      <div class="section-body">
 
-          <li class="social-item">
-            <a href="https://linkedin.com/in/nisma-amjad" class="social-link">
-              <ion-icon name="logo-linkedin"></ion-icon>
-            </a>
-          </li>
-
-        </ul>
-
-        <div class="separator"></div>
-
-        <ul class="contacts-list">
-
-          <li class="contact-item">
-
-            <div class="icon-box">
-              <ion-icon name="language-outline"></ion-icon>
-            </div>
-
-            <div class="contact-info">
-              <p class="contact-title">Languages</p>
-
-              <span class="contact-link">English, Urdu, Spanish, French</span>
-            </div>
-
-          </li>
-
-          <li class="contact-item">
-
-            <div class="icon-box">
-              <ion-icon name="code-slash-outline"></ion-icon>
-            </div>
-
-            <div class="contact-info">
-              <p class="contact-title">Code</p>
-
-              <span class="contact-link">Python, Matlab, C, R</span>
-            </div>
-
-          </li>
-
-          <li class="contact-item">
-
-            <div class="icon-box">
-              <ion-icon name="location-outline"></ion-icon>
-            </div>
-
-            <div class="contact-info">
-              <p class="contact-title">Current location</p>
-
-              <address>Paris, France</address>
-            </div>
-
-          </li>
-
-        </ul>
-	      
-      </div>
-
-    </aside>
-
-
-
-
-
-    <!--
-      - #main-content
-    -->
-
-    <div class="main-content">
-
-      <!--
-        - #NAVBAR
-      -->
-
-      <nav class="navbar">
-
-        <ul class="navbar-list">
-
-          <li class="navbar-item">
-            <button class="navbar-link  active" data-nav-link>About</button>
-          </li>
-
-          <li class="navbar-item">
-            <button class="navbar-link" data-nav-link>Resume</button>
-          </li>
-
-          <!--
-          <li class="navbar-item">
-            <button class="navbar-link" data-nav-link>Portfolio</button>
-          </li>
-	  -->
-
-          <li class="navbar-item">
-            <button class="navbar-link" data-nav-link>Publications</button>
-          </li>
-	
-
-
-        </ul>
-
-      </nav>
-
-
-
-
-
-      <!--
-        - #ABOUT
-      -->
-
-      <article class="about  active" data-page="about">
-
-        <header>
-          <h2 class="h2 article-title">About me</h2>
-        </header>
-
-        <section class="about-text">
-          <p>
-            I am Nisma, I am a biomedical engineer and I am currently focusing on medical image analysis in the digital pathology field.
-
-            I recently graduated from the Erasmus Mundus Joint Master Degree "Medical Imaging and Applications" and did my master's thesis on image analysis for lung cancer tissue at Ummon Healthtech in Dijon, France.
-
-            My research interest covers computer-aided diagnostics, disease understanding and explainability.
-          </p>
-
-          <p>
-            
-          </p>
-        </section>
-
-
-        <!--
-          - service
-        -->
-
-        <section class="service">
-
-          <h3 class="h3 service-title">What I'm doing</h3>
-
-          <ul class="service-list">
-
-            <li class="service-item">
-
-              <!--<div class="service-icon-box">
-                <img src="./assets/images/icon-design.svg
-                " alt="design icon" width="40">
-              </div>-->
-
-              <div class="service-content-box">
-                <h4 class="h4 service-item-title">Image Clasification and Segmentation</h4>
-
-                <p class="service-item-text">
-                 	<ul>
-                		<li style="list-style:disc;"> Python: PyTorch, Torchvision, scikit-learn </li>
-                	</ul>
-                </p>
-              </div>
-
-            </li>
-
-            <li class="service-item">
-
-              <!--<div class="service-icon-box">
-                <img src="./assets/images/icon-dev.svg" alt="Web development icon" width="40">
-              </div>-->
-
-              <div class="service-content-box">
-                <h4 class="h4 service-item-title">Explainable AI</h4>
-
-                <p class="service-item-text">
-                	<ul>
-                		<li style="list-style:disc;"> Python: GradCAM </li>
-                	</ul>
-                </p>
-              </div>
-
-            </li>
-
-            <li class="service-item">
-
-              <!--<div class="service-icon-box">
-                <img src="./assets/images/icon-app.svg" alt="mobile app icon" width="40">
-              </div>-->
-
-              <div class="service-content-box">
-                <h4 class="h4 service-item-title">Image Registration</h4>
-
-                <p class="service-item-text">
-                	<ul>
-                  		<li style="list-style:disc;"> Elastix toolbox </li>
-                 		<li style="list-style:disc;"> Matlab </li>
-                 	</ul>
-                </p>
-              </div>
-
-            </li>
-
-            <li class="service-item">
-
-              <!--<div class="service-icon-box">
-                <img src="./assets/images/icon-photo.svg" alt="camera icon" width="40">
-              </div>-->
-
-              <div class="service-content-box">
-                <h4 class="h4 service-item-title">Statistics</h4>
-
-                <p class="service-item-text">
-                 	<ul> 
-                 		<li style="list-style:disc;"> R </li>
-               		</ul>
-                </p>
-              </div>
-
-            </li>
-
-          </ul>
-
-        </section>
-
-        <section class="service">
-
-          <h3 class="h3 service-title">Experience</h3>
-
-          <ul class="service-list">
-
-          	<li class="service-item">
-
-              <!--<div class="service-icon-box">
-                <img src="./assets/images/icon-app.svg" alt="mobile app icon" width="40">
-              </div>-->
-	      <div class="service-content-box">
-	      	<h4 class="h4 service-item-title">Research Engineer</h4>
-		
-	      	<p class="service-item-text">
-		  <ul>
-		  	<li style="list-style:disc;"> ISIR Lab, Sorbonne University & Institut Curie </li>
-		  </ul>
-	      	</p>
-	      </div>
-		
-		  </li>
-		
-		</ul>
-
-              <div class="service-content-box">
-                <h4 class="h4 service-item-title">Digital Pathology</h4>
-
-                <p class="service-item-text">
-                  <ul> <li style="list-style:disc;"> Lung tissue dataset (Ummon Healthtech) </li> </ul>
-                </p>
-              </div>
-
-            </li>
-
-            <li class="service-item">
-
-              <!--<div class="service-icon-box">
-                <img src="./assets/images/icon-photo.svg" alt="camera icon" width="40">
-              </div>-->
-
-              <div class="service-content-box">
-                <h4 class="h4 service-item-title">Gene expression data</h4>
-
-                <p class="service-item-text">
-                  <ul> <li style="list-style:disc;"> Alzheimer's dataset </li> </ul>
-                </p>
-              </div>
-
-            </li>
-
-            <li class="service-item">
-
-              <!--<div class="service-icon-box">
-                <img src="./assets/images/icon-design.svg
-                " alt="design icon" width="40">
-              </div>-->
-
-              <div class="service-content-box">
-                <h4 class="h4 service-item-title">MRI</h4>
-
-                <p class="service-item-text">
-                  <ul> 
-                  	<li style="list-style:disc;"> PI-CAI (Prostate Imaging: Cancer AI) </li>
-                  	<li style="list-style:disc;"> MRNet (knee MRI dataset) </li> 
-                  </ul>
-                </p>
-              </div>
-
-            </li>
-
-            <li class="service-item">
-
-              <!--<div class="service-icon-box">
-                <img src="./assets/images/icon-dev.svg" alt="Web development icon" width="40">
-              </div>-->
-
-              <div class="service-content-box">
-                <h4 class="h4 service-item-title">Brain Computer Interface / EEG</h4>
-
-                <p class="service-item-text">
-                  <ul> <li style="list-style:disc;"> Dataset by g.tec </li> </ul>
-                </p>
-              </div>
-
-            </li>
-
-            
-
-          </ul>
-
-        </section>
-
-        <!--
-          - testimonials modal
-        -->
-        <div class="modal-container" data-modal-container>
-          <div class="overlay" data-overlay></div>
-          <section class="testimonials-modal">
-            <button class="modal-close-btn" data-modal-close-btn>
-              <ion-icon name="close-outline"></ion-icon>
-            </button>
-          </section>
+        <div class="filters" role="group" aria-label="Filter projects">
+          <button class="filter" aria-pressed="true" data-filter="all">All</button>
+          <button class="filter" aria-pressed="false" data-filter="imaging">Imaging</button>
+          <button class="filter" aria-pressed="false" data-filter="hardware">Hardware and robotics</button>
+          <button class="filter" aria-pressed="false" data-filter="health">Health AI</button>
+          <button class="filter" aria-pressed="false" data-filter="open">Open source</button>
         </div>
-
-      </article>
-
-
-
-
-
-      <!--
-        - #RESUME
-      -->
-
-      <article class="resume" data-page="resume">
-
-        <header>
-          <h2 class="h2 article-title">Resume</h2>
-        </header>
-
-        <section class="timeline">
-
-          <div class="title-wrapper">
-            <div class="icon-box">
-              <ion-icon name="book-outline"></ion-icon>
-            </div>
-
-            <h3 class="h3">Education</h3>
-          </div>
-
-          <ol class="timeline-list">
-
-            <li class="timeline-item">
-
-              <h4 class="h4 timeline-item-title">Master of Science in Medical Imaging and Applications</h4>
-              <span>University of Girona (Spain), University of Cassino (Italy), University of Burgundy (France)
-              <span>2021-2023</span>
-
-              <p class="timeline-text">
-                Erasmus mundus scholar
-              </p>
-
-            </li>
-
-            <li class="timeline-item">
-
-              <h4 class="h4 timeline-item-title">Spring School in BCI & Neurotechnology</h4>
-              <span>g.tec medical engineering (Austria)</span>
-              <span>2022</span>
-
-              <p class="timeline-text">
-                Extracurricular course
-              </p>
-
-            </li>
-
-            <li class="timeline-item">
-
-              <h4 class="h4 timeline-item-title">Bachelors of science in Biomedical Engineering</h4>
-              <span>Riphah International University (Pakistan), University of Arkansas (USA)</span>
-              <span>2016-2021</span>
-
-              <p class="timeline-text">
-                Exchange year in Arkansas
-              </p>
-
-            </li>
-
-          </ol>
-
-        </section>
-
-        <section class="timeline">
-
-          <div class="title-wrapper">
-            <div class="icon-box">
-              <ion-icon name="book-outline"></ion-icon>
-            </div>
-
-            <h3 class="h3">Experience</h3>
-          </div>
-
-          <ol class="timeline-list">
-
-            <li class="timeline-item">
-
-              <h4 class="h4 timeline-item-title">Master thesis intern</h4>
-              <span>Ummon Healthtech (France)</span>
-              <span>2023 (5 months)</span>
-
-              <p class="timeline-text">
-                Combining features extracted with deep neural networks and hand-crafted features for gene mutation understanding in histopathological images of the lung.
-              </p>
-
-            </li>
-
-            <li class="timeline-item">
-
-              <h4 class="h4 timeline-item-title">Intern</h4>
-              <span>WEISS Lab/University College London (United Kingdom)</span>
-              <span>2022 (4 months)</span>
-
-              <p class="timeline-text">
-               	Prostate cancer segmentation based on a U-Net using the PICAI challenge dataset.
-              </p>
-
-            </li>
-
-            <li class="timeline-item">
-
-              <h4 class="h4 timeline-item-title">Summer Intern</h4>	
-              <span>X-Ray Lab (Germany)</span>
-              <span>2022 (2 months)</span>
-
-              <p class="timeline-text">
-                Anomaly detection with few-shot learning using the MVTec AD dataset.
-              </p>
-
-            </li>
-
-            <li class="timeline-item">
-
-              <h4 class="h4 timeline-item-title">Intern</h4>	
-              <span>X-Sense digital (Pakistan)</span>
-              <span>2020-2021 (9 months)</span>
-
-              <p class="timeline-text">
-                Classification and explainable AI project, using the MRNEt dataset, containing MRI images of the knee.
-              </p>
-
-            </li>
-
-          </ol>
-
-        </section>
-
-        <section class="skill">
-
-          <h3 class="h3 skills-title">My skills</h3>
-
-          <ul class="skills-list content-card">
-
-            <li class="skills-item">
-
-              <div class="title-wrapper">
-                <h5 class="h5">Schikit-learn</h5>
-                <data value="80">80%</data>
-              </div>
-
-              <div class="skill-progress-bg">
-                <div class="skill-progress-fill" style="width: 80%;"></div>
-              </div>
-
-            </li>
-
-            <li class="skills-item">
-
-              <div class="title-wrapper">
-                <h5 class="h5">PyTorch</h5>
-                <data value="70">70%</data>
-              </div>
-
-              <div class="skill-progress-bg">
-                <div class="skill-progress-fill" style="width: 70%;"></div>
-              </div>
-
-            </li>
-
-            <li class="skills-item">
-
-              <div class="title-wrapper">
-                <h5 class="h5">TensorFlow</h5>
-                <data value="60">60%</data>
-              </div>
-
-              <div class="skill-progress-bg">
-                <div class="skill-progress-fill" style="width: 60%;"></div>
-              </div>
-
-            </li>
-
-            <li class="skills-item">
-
-              <div class="title-wrapper">
-                <h5 class="h5">Elastix</h5>
-                <data value="80">80%</data>
-              </div>
-
-              <div class="skill-progress-bg">
-                <div class="skill-progress-fill" style="width: 80%;"></div>
-              </div>
-
-            </li>
-
-            <li class="skills-item">
-
-              <div class="title-wrapper">
-                <h5 class="h5">OpenCV</h5>
-                <data value="70">70%</data>
-              </div>
-
-              <div class="skill-progress-bg">
-                <div class="skill-progress-fill" style="width: 70%;"></div>
-              </div>
-
-            </li>
-
-          </ul>
-
-        </section>
-
-      </article>
-
-
-
-
-
-      <!--
-        - #PORTFOLIO
-      -->
-
-      <article class="portfolio" data-page="portfolio">
-
-        <header>
-          <h2 class="h2 article-title">Portfolio</h2>
-        </header>
-
-        <section class="projects">
-
-          <ul class="filter-list">
-
-            <li class="filter-item">
-              <button class="active" data-filter-btn>All</button>
-            </li>
-
-            <li class="filter-item">
-              <button data-filter-btn>Web design</button>
-            </li>
-
-            <li class="filter-item">
-              <button data-filter-btn>Applications</button>
-            </li>
-
-            <li class="filter-item">
-              <button data-filter-btn>Web development</button>
-            </li>
-
-          </ul>
-
-          <div class="filter-select-box">
-
-            <button class="filter-select" data-select>
-
-              <div class="select-value" data-selecct-value>Select category</div>
-
-              <div class="select-icon">
-                <ion-icon name="chevron-down"></ion-icon>
-              </div>
-
+        <p class="filter-count" aria-live="polite" data-count>13 projects</p>
+
+        <ol class="projects" data-projects>
+
+          <li class="project" data-tags="open imaging">
+            <button class="project-head" aria-expanded="false">
+              <span class="project-year">2024&ndash;26</span>
+              <span class="project-name">Yomix</span>
+              <span class="project-line">Interactive exploration of omics data, published in <i>Bioinformatics</i></span>
             </button>
-
-            <ul class="select-list">
-
-              <li class="select-item">
-                <button data-select-item>All</button>
-              </li>
-
-              <li class="select-item">
-                <button data-select-item>Web design</button>
-              </li>
-
-              <li class="select-item">
-                <button data-select-item>Applications</button>
-              </li>
-
-              <li class="select-item">
-                <button data-select-item>Web development</button>
-              </li>
-
-            </ul>
-
-          </div>
-
-          <ul class="project-list">
-
-            <li class="project-item  active" data-filter-item data-category="web development">
-              <a href="#">
-
-                <figure class="project-img">
-                  <div class="project-item-icon-box">
-                    <ion-icon name="eye-outline"></ion-icon>
-                  </div>
-
-                  <img src="./assets/images/project-1.jpg" alt="finance" loading="lazy">
-                </figure>
-
-                <h3 class="project-title">Finance</h3>
-
-                <p class="project-category">Web development</p>
-
-              </a>
-            </li>
-
-            <li class="project-item  active" data-filter-item data-category="web development">
-              <a href="#">
-
-                <figure class="project-img">
-                  <div class="project-item-icon-box">
-                    <ion-icon name="eye-outline"></ion-icon>
-                  </div>
-
-                  <img src="./assets/images/project-2.png" alt="orizon" loading="lazy">
-                </figure>
-
-                <h3 class="project-title">Orizon</h3>
-
-                <p class="project-category">Web development</p>
-
-              </a>
-            </li>
-
-            <li class="project-item  active" data-filter-item data-category="web design">
-              <a href="#">
-
-                <figure class="project-img">
-                  <div class="project-item-icon-box">
-                    <ion-icon name="eye-outline"></ion-icon>
-                  </div>
-
-                  <img src="./assets/images/project-3.jpg" alt="fundo" loading="lazy">
-                </figure>
-
-                <h3 class="project-title">Fundo</h3>
-
-                <p class="project-category">Web design</p>
-
-              </a>
-            </li>
-
-            <li class="project-item  active" data-filter-item data-category="applications">
-              <a href="#">
-
-                <figure class="project-img">
-                  <div class="project-item-icon-box">
-                    <ion-icon name="eye-outline"></ion-icon>
-                  </div>
-
-                  <img src="./assets/images/project-4.png" alt="brawlhalla" loading="lazy">
-                </figure>
-
-                <h3 class="project-title">Brawlhalla</h3>
-
-                <p class="project-category">Applications</p>
-
-              </a>
-            </li>
-
-            <li class="project-item  active" data-filter-item data-category="web design">
-              <a href="#">
-
-                <figure class="project-img">
-                  <div class="project-item-icon-box">
-                    <ion-icon name="eye-outline"></ion-icon>
-                  </div>
-
-                  <img src="./assets/images/project-5.png" alt="dsm." loading="lazy">
-                </figure>
-
-                <h3 class="project-title">DSM.</h3>
-
-                <p class="project-category">Web design</p>
-
-              </a>
-            </li>
-
-            <li class="project-item  active" data-filter-item data-category="web design">
-              <a href="#">
-
-                <figure class="project-img">
-                  <div class="project-item-icon-box">
-                    <ion-icon name="eye-outline"></ion-icon>
-                  </div>
-
-                  <img src="./assets/images/project-6.png" alt="metaspark" loading="lazy">
-                </figure>
-
-                <h3 class="project-title">MetaSpark</h3>
-
-                <p class="project-category">Web design</p>
-
-              </a>
-            </li>
-
-            <li class="project-item  active" data-filter-item data-category="web development">
-              <a href="#">
-
-                <figure class="project-img">
-                  <div class="project-item-icon-box">
-                    <ion-icon name="eye-outline"></ion-icon>
-                  </div>
-
-                  <img src="./assets/images/project-7.png" alt="summary" loading="lazy">
-                </figure>
-
-                <h3 class="project-title">Summary</h3>
-
-                <p class="project-category">Web development</p>
-
-              </a>
-            </li>
-
-            <li class="project-item  active" data-filter-item data-category="applications">
-              <a href="#">
-
-                <figure class="project-img">
-                  <div class="project-item-icon-box">
-                    <ion-icon name="eye-outline"></ion-icon>
-                  </div>
-
-                  <img src="./assets/images/project-8.jpg" alt="task manager" loading="lazy">
-                </figure>
-
-                <h3 class="project-title">Task Manager</h3>
-
-                <p class="project-category">Applications</p>
-
-              </a>
-            </li>
-
-            <li class="project-item  active" data-filter-item data-category="web development">
-              <a href="#">
-
-                <figure class="project-img">
-                  <div class="project-item-icon-box">
-                    <ion-icon name="eye-outline"></ion-icon>
-                  </div>
-
-                  <img src="./assets/images/project-9.png" alt="arrival" loading="lazy">
-                </figure>
-
-                <h3 class="project-title">Arrival</h3>
-
-                <p class="project-category">Web development</p>
-
-              </a>
-            </li>
-
-          </ul>
-
-        </section>
-
-      </article>
-
-
-
-
-
-      <!--
-        - #BLOG
-      -->
-
-      <article class="blog" data-page="publications">
-
-        <header>
-          <h2 class="h2 article-title">Publications</h2>
-        </header>
-
-        <section class="blog-posts">
-
-          <ul class="blog-posts-list">
-
-            <li class="blog-post-item">
-              <a href="https://ieeexplore.ieee.org/document/8626663">
-
-                <figure class="blog-banner-box" style="background-color: #a66f74;">
-                  <img src="./assets/images/iecbes_2018.svg" alt="IECBES conference" loading="lazy" style="max-width: 100%; height:auto">
-                </figure>
-
-                <div class="blog-content">
-
-                  <div class="blog-meta">
-                    <p class="blog-category">IECBES (Malaysia)</p>
-                    <span class="dot"></span>
-                    <time datetime="2022-02-23">2018</time>
-                  </div>
-
-                  <h3 class="h3" style="margin: 10px;">Analysis of Electroencephalographic Singal Acquisition and Processing for Use in Robotic Arm Movement</h3>
-
-                  <p class="blog-item-title blog-text">
-                    ieeexplore.ieee.org/document/8626663
-                  </p>
-
-                </div>
-
-              </a>
-            </li>
-
-            <li class="blog-post-item">
-              <a href="https://ieeexplore.ieee.org/document/8626696">
-
-                <figure class="blog-banner-box" style="background-color: #a66f74;">
-                  <img src="./assets/images/iecbes_2018.svg" alt="IECBES conference" loading="lazy" style="max-width: 100%; height:auto">
-                </figure>
-
-                <div class="blog-content">
-
-                  <div class="blog-meta">
-                    <p class="blog-category">IECBES (Malaysia)</p>
-
-                    <span class="dot"></span>
-
-                    <time datetime="2022-02-23">2018</time>
-                  </div>
-
-
-                  <h3 class="h3" style="margin: 10px;">Detection of Alzheimer’s Disease Using Optimized EEG Data Acquisition and its Effect on Reaction Time</h3>
-
-                  <p class="blog-item-title blog-text">
-                    ieeexplore.ieee.org/document/8626696
-                  </p>
-
-
-                </div>
-
-              </a>
-            </li>
-
-
-          </ul>
-
-        </section>
-
-      </article>
-
-
-
-
-
-      <!--
-        - #CONTACT
-      -->
-
-      <article class="contact" data-page="contact">
-
-        <header>
-          <h2 class="h2 article-title">Contact</h2>
-        </header>
-
-        <section class="mapbox" data-mapbox>
-          <figure>
-            <iframe
-              src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d199666.5651251294!2d-121.58334177520186!3d38.56165006739519!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x809ac672b28397f9%3A0x921f6aaa74197fdb!2sSacramento%2C%20CA%2C%20USA!5e0!3m2!1sen!2sbd!4v1647608789441!5m2!1sen!2sbd"
-              width="400" height="300" loading="lazy"></iframe>
-          </figure>
-        </section>
-
-        <section class="contact-form">
-
-          <h3 class="h3 form-title">Contact Form</h3>
-
-          <form action="#" class="form" data-form>
-
-            <div class="input-wrapper">
-              <input type="text" name="fullname" class="form-input" placeholder="Full name" required data-form-input>
-
-              <input type="email" name="email" class="form-input" placeholder="Email address" required data-form-input>
+            <div class="project-body" hidden>
+              <p>
+                An open-source tool for exploring low-dimensional embeddings (UMAP, t-SNE, VAEs) of omics data. You
+                select a cluster with a lasso and get its gene signature almost instantly. I made plot rendering three
+                times faster with a custom violin-plot engine, cut memory use by 40%, and built the CI/CD pipelines and
+                documentation. Built at ISIR and Institut Curie with Nicolas Perrin-Gilbert and Joshua Waterfall's team.
+              </p>
+              <p class="project-tools">Python, AnnData, REST APIs, Docker, CI/CD, Sphinx. Install with <code>pip install yomix</code>.</p>
+              <p class="project-links">
+                <a href="https://github.com/perrin-isir/yomix" target="_blank" rel="noopener">Code</a>
+                <a href="https://perrin-isir.github.io/yomix" target="_blank" rel="noopener">Documentation</a>
+                <a href="https://www.biorxiv.org/content/10.64898/2025.12.05.692343v1" target="_blank" rel="noopener">Preprint</a>
+              </p>
             </div>
+          </li>
 
-            <textarea name="message" class="form-input" placeholder="Your Message" required data-form-input></textarea>
-
-            <button class="form-btn" type="submit" disabled data-form-btn>
-              <ion-icon name="paper-plane"></ion-icon>
-              <span>Send Message</span>
+          <li class="project" data-tags="health">
+            <button class="project-head" aria-expanded="false">
+              <span class="project-year">2026</span>
+              <span class="project-name">Continuum</span>
+              <span class="project-line">A voice companion for older adults, top 5 team at AI Health Hack 2</span>
             </button>
+            <div class="project-body" hidden>
+              <p>
+                Built in seven hours with Dhruv Malik and Kope Emmanuel Tro at AI Health Hack 2, hosted by Alan with
+                Qovery, AWS and THRYVE. Continuum is a long-term voice companion that helps older adults keep up with
+                medication and follow-up care. It speaks at a natural, unhurried pace, runs text-to-speech on the
+                device using the open-source Kyutai voice stack, and sends real-time updates to caregivers.
+              </p>
+              <p class="project-tools">Voice AI, retrieval-augmented generation, FastAPI, AWS, Docker.</p>
+            </div>
+          </li>
 
-          </form>
+          <li class="project" data-tags="imaging health">
+            <button class="project-head" aria-expanded="false">
+              <span class="project-year">Now</span>
+              <span class="project-name">Tumour microenvironment from CT</span>
+              <span class="project-line">Reading the biology around a tumour from routine scans, at Gustave Roussy</span>
+            </button>
+            <div class="project-body" hidden>
+              <p>
+                Combining CT foundation models (CT-FM, FMCIB, TAP-CT, FlexiCT) with single-cell and transcriptomic models
+                (scGPT, COMPASS) to infer features of the tumour microenvironment from routine CT scans. The work uses
+                contrastive learning, cross- and self-attention fusion, LoRA fine-tuning and TabNet.
+              </p>
+            </div>
+          </li>
 
-        </section>
+          <li class="project" data-tags="hardware">
+            <button class="project-head" aria-expanded="false">
+              <span class="project-year">Now</span>
+              <span class="project-name">EMG for robot control</span>
+              <span class="project-line">Muscle-signal models for a NeurIPS challenge, steering simulated robots and drones</span>
+            </button>
+            <div class="project-body" hidden>
+              <p>
+                Modelling electromyography (EMG) signals for a NeurIPS challenge, then using the decoded movement to
+                control robots and drones in Gazebo simulation.
+              </p>
+              <p class="project-tools">EMG, signal processing, deep learning, Gazebo.</p>
+            </div>
+          </li>
 
-      </article>
+          <li class="project" data-tags="open hardware">
+            <button class="project-head" aria-expanded="false">
+              <span class="project-year">2026</span>
+              <span class="project-name">SOFIE on any GPU</span>
+              <span class="project-line">Google Summer of Code with CERN-HSF: one inference code base for CPUs and GPUs</span>
+            </button>
+            <div class="project-body" hidden>
+              <p>
+                As a Google Summer of Code 2026 contributor with CERN-HSF, I worked on SOFIE, the machine-learning
+                inference engine in CERN's ROOT framework. SOFIE turns ONNX models into standalone C++ code, but that
+                code ran only on CPUs. The project adds an Alpaka backend so the same generated code can run on NVIDIA
+                and AMD GPUs as well as CPUs, starting with element-wise operators, batch normalisation, convolution and
+                transposed convolution. Mentored by Lorenzo Moneta and Sanjiban Sengupta.
+              </p>
+              <p class="project-tools">C++, Alpaka, CUDA, ROCm, ONNX, CMake.</p>
+            </div>
+          </li>
 
-    </div>
+          <li class="project" data-tags="open">
+            <button class="project-head" aria-expanded="false">
+              <span class="project-year">2025</span>
+              <span class="project-name">skrub</span>
+              <span class="project-line">Open-source sprint with Gaël Varoquaux's team at Inria and Probabl</span>
+            </button>
+            <div class="project-body" hidden>
+              <p>
+                I contributed to skrub, an open-source Python library for preparing data tables for machine learning,
+                during its second community sprint in Paris. skrub was started by Gaël Varoquaux's team at Inria and is
+                now developed with Probabl. The sprint was led by Riccardo Cappuzzo, Gaël Varoquaux and Marie Sacksick,
+                with Paris Women in Machine Learning and Data Science.
+              </p>
+              <p class="project-links">
+                <a href="https://skrub-data.org" target="_blank" rel="noopener">skrub website</a>
+                <a href="https://github.com/skrub-data/skrub" target="_blank" rel="noopener">Code</a>
+              </p>
+            </div>
+          </li>
+
+          <li class="project" data-tags="hardware imaging">
+            <button class="project-head" aria-expanded="false">
+              <span class="project-year">2025</span>
+              <span class="project-name">YOLOv11 on small devices</span>
+              <span class="project-line">Quantizing a detection model to run on embedded hardware</span>
+            </button>
+            <div class="project-body" hidden>
+              <p>
+                Quantized a YOLOv11 object-detection model for edge deployment with the RDK toolchain, so it can run
+                on small, low-power hardware instead of a GPU server.
+              </p>
+              <p class="project-tools">YOLOv11, quantization, RDK toolchain.</p>
+            </div>
+          </li>
+
+          <li class="project" data-tags="hardware health">
+            <button class="project-head" aria-expanded="false">
+              <span class="project-year">2020</span>
+              <span class="project-name">Soft ankle-foot orthosis</span>
+              <span class="project-line">A low-cost brace for people recovering from stroke, nationally funded</span>
+            </button>
+            <div class="project-body" hidden>
+              <p>
+                My bachelor's thesis at Riphah International University: a low-cost, soft ankle-foot orthosis for
+                post-stroke patients. It was funded by the National Grassroots ICT Research Initiative, selected from
+                1,000 projects across Pakistan.
+              </p>
+              <p class="project-tools">Medical device design, rehabilitation engineering.</p>
+            </div>
+          </li>
+
+          <li class="project" data-tags="hardware">
+            <button class="project-head" aria-expanded="false">
+              <span class="project-year">2018</span>
+              <span class="project-name">EEG-controlled robotic arm</span>
+              <span class="project-line">Brain signals driving a robotic arm, Best Paper at IECBES</span>
+            </button>
+            <div class="project-body" hidden>
+              <p>
+                Acquired and processed EEG signals from an Emotiv Epoc headset to drive the movement of a robotic arm.
+                The paper won the Best Paper Award at the IEEE-EMBS Conference on Biomedical Engineering and Sciences
+                (IECBES) in Malaysia.
+              </p>
+              <p class="project-links">
+                <a href="https://ieeexplore.ieee.org/document/8626663" target="_blank" rel="noopener">Paper</a>
+              </p>
+            </div>
+          </li>
+
+          <li class="project" data-tags="imaging">
+            <button class="project-head" aria-expanded="false">
+              <span class="project-year">2023</span>
+              <span class="project-name">Gene mutations from lung tissue</span>
+              <span class="project-line">Predicting mutations from what tumour tissue looks like, at UMMON HealthTech</span>
+            </button>
+            <div class="project-body" hidden>
+              <p>
+                My master's thesis: inferring gene-mutation patterns from histopathology images of lung adenocarcinoma
+                (TCGA-LUAD), combining features from deep networks with hand-crafted ones.
+              </p>
+              <p class="project-tools">Digital pathology, deep learning, feature engineering.</p>
+            </div>
+          </li>
+
+          <li class="project" data-tags="imaging">
+            <button class="project-head" aria-expanded="false">
+              <span class="project-year">2022</span>
+              <span class="project-name">Prostate cancer segmentation</span>
+              <span class="project-line">A U-Net baseline for the PI-CAI challenge, at University College London</span>
+            </button>
+            <div class="project-body" hidden>
+              <p>
+                With the WEISS lab at University College London, I built a U-Net baseline for segmenting prostate
+                cancer on MRI for the PI-CAI challenge.
+              </p>
+            </div>
+          </li>
+
+          <li class="project" data-tags="imaging">
+            <button class="project-head" aria-expanded="false">
+              <span class="project-year">2022</span>
+              <span class="project-name">Few-shot anomaly detection</span>
+              <span class="project-line">Finding defects from very few examples, at XRAY-LAB in Germany</span>
+            </button>
+            <div class="project-body" hidden>
+              <p>
+                Trained Patch Distribution Modeling (PaDiM) for anomaly detection on the MVTec AD dataset, learning what
+                "normal" looks like from a handful of images.
+              </p>
+            </div>
+          </li>
+
+          <li class="project" data-tags="imaging health">
+            <button class="project-head" aria-expanded="false">
+              <span class="project-year">2020&ndash;21</span>
+              <span class="project-name">Knee injuries on MRI</span>
+              <span class="project-line">Detecting ligament and meniscal tears, with explanations doctors can check</span>
+            </button>
+            <div class="project-body" hidden>
+              <p>
+                Deep learning to detect anterior cruciate ligament and meniscal tears on MRNet, the Stanford knee MRI
+                dataset, with Grad-CAM maps showing which part of the scan drove each prediction. Started during the
+                Pakistan&ndash;U.S. Alumni Network internship and continued at Sense Digital in Islamabad.
+              </p>
+            </div>
+          </li>
+
+        </ol>
+      </div>
+    </section>
+
+
+    <section class="section" id="experience" aria-labelledby="experience-title">
+      <h2 class="section-title" id="experience-title">Experience</h2>
+
+      <div class="section-body">
+        <ol class="timeline">
+          <li>
+            <span class="when">2026&ndash;now</span>
+            <div>
+              <h3>Artificial intelligence engineer, Gustave Roussy</h3>
+              <p>Villejuif, France. Foundation models for CT and genomics in oncology.</p>
+            </div>
+          </li>
+          <li>
+            <span class="when">2026</span>
+            <div>
+              <h3>Google Summer of Code contributor, CERN-HSF</h3>
+              <p>Performance-portable GPU inference for SOFIE, the ML inference engine in CERN's ROOT framework.</p>
+            </div>
+          </li>
+          <li>
+            <span class="when">2024&ndash;26</span>
+            <div>
+              <h3>Research engineer, ISIR (Sorbonne Université) and Institut Curie</h3>
+              <p>Paris. Co-developed Yomix; analysed RNA-seq and methylation data to study cancer mechanisms.</p>
+            </div>
+          </li>
+          <li>
+            <span class="when">2023</span>
+            <div>
+              <h3>AI intern, UMMON HealthTech</h3>
+              <p>Dijon, France. Master's thesis on gene mutations in lung cancer tissue.</p>
+            </div>
+          </li>
+          <li>
+            <span class="when">2022</span>
+            <div>
+              <h3>Medical imaging intern, WEISS, University College London</h3>
+              <p>London. Prostate cancer segmentation for PI-CAI.</p>
+            </div>
+          </li>
+          <li>
+            <span class="when">2022</span>
+            <div>
+              <h3>Summer intern, XRAY-LAB</h3>
+              <p>Sternenfels, Germany. Few-shot anomaly detection.</p>
+            </div>
+          </li>
+          <li>
+            <span class="when">2020&ndash;21</span>
+            <div>
+              <h3>Junior research scientist, Sense Digital</h3>
+              <p>Islamabad. Explainable AI for knee MRI.</p>
+            </div>
+          </li>
+          <li>
+            <span class="when">2020</span>
+            <div>
+              <h3>Deep learning intern, Pakistan&ndash;U.S. Alumni Network and U.S. Embassy Islamabad</h3>
+              <p>Deep learning for knee injury diagnosis.</p>
+            </div>
+          </li>
+        </ol>
+
+        <h3 class="sub-title">Education</h3>
+        <ol class="timeline">
+          <li>
+            <span class="when">2021&ndash;23</span>
+            <div>
+              <h3>Erasmus Mundus Joint Master's in Medical Imaging and Applications (MAIA)</h3>
+              <p>Université de Bourgogne, Università di Cassino and Universitat de Girona. Erasmus Mundus scholar, ranked 2nd of 535 applicants.</p>
+            </div>
+          </li>
+          <li>
+            <span class="when">2016&ndash;21</span>
+            <div>
+              <h3>Bachelor of Science in Biomedical Engineering, Riphah International University</h3>
+              <p>Islamabad. GPA 3.89/4. Exchange semester at the University of Arkansas in 2019 as a Global UGRAD scholar.</p>
+            </div>
+          </li>
+        </ol>
+
+        <h3 class="sub-title">Toolkit</h3>
+        <dl class="toolkit">
+          <div><dt>Deep learning</dt><dd>PyTorch, TensorFlow, scikit-learn, LoRA, contrastive learning, attention models, TabNet</dd></div>
+          <div><dt>Imaging</dt><dd>CT, MRI, histopathology, segmentation, registration (Elastix), OpenCV, Grad-CAM</dd></div>
+          <div><dt>Omics</dt><dd>RNA-seq, DNA methylation, AnnData, scGPT</dd></div>
+          <div><dt>Engineering</dt><dd>Python, C, C++, Matlab, R, CUDA, Alpaka, ONNX, Docker, CI/CD, FastAPI, edge quantization</dd></div>
+          <div><dt>Signals and robotics</dt><dd>EEG, EMG, Gazebo, drone simulation</dd></div>
+        </dl>
+      </div>
+    </section>
+
+
+    <section class="section" id="publications" aria-labelledby="publications-title">
+      <h2 class="section-title" id="publications-title">Publications</h2>
+
+      <div class="section-body">
+        <ul class="pubs">
+          <li>
+            <a href="https://www.biorxiv.org/content/10.64898/2025.12.05.692343v1" target="_blank" rel="noopener">Yomix: An interactive tool for the exploration of low-dimensional embeddings in omics data</a>
+            <p><i>Bioinformatics</i>, 2026. Preprint on bioRxiv, 2025.</p>
+          </li>
+          <li>
+            <a href="https://ieeexplore.ieee.org/document/8626663" target="_blank" rel="noopener">Analysis of electroencephalographic signal acquisition and processing for use in robotic arm movement</a>
+            <p>IECBES, Malaysia, 2018. Best Paper Award.</p>
+          </li>
+          <li>
+            <a href="https://ieeexplore.ieee.org/document/8626696" target="_blank" rel="noopener">Detection of Alzheimer's disease using optimized EEG data acquisition and its effect on reaction time</a>
+            <p>IECBES, Malaysia, 2018.</p>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+
+    <section class="section" id="recognition" aria-labelledby="recognition-title">
+      <h2 class="section-title" id="recognition-title">Recognition and community</h2>
+
+      <div class="section-body two-col">
+        <div>
+          <h3 class="sub-title first">Awards</h3>
+          <ul class="facts">
+            <li><span class="when">2026</span> Top 5 team, AI Health Hack 2</li>
+            <li><span class="when">2021</span> Erasmus Mundus scholarship, ranked 2nd of 535</li>
+            <li><span class="when">2020</span> National Grassroots ICT Research Initiative funding, one of 1,000 projects</li>
+            <li><span class="when">2020</span> U.S. Department of State grant for STEM career awareness</li>
+            <li><span class="when">2019</span> Arkansas Traveler Award, Governor of Arkansas</li>
+            <li><span class="when">2019</span> Global UGRAD scholarship, selected from 1,000 applicants</li>
+            <li><span class="when">2018</span> Best Paper Award, IECBES</li>
+            <li><span class="when">2016</span> Talent scholarship, Riphah International University</li>
+          </ul>
+        </div>
+        <div>
+          <h3 class="sub-title first">Volunteering</h3>
+          <ul class="facts">
+            <li><span class="when">2025</span> Volunteer at PyData Paris</li>
+            <li><span class="when">2025</span> Contributor at the skrub open-source sprint, with Gaël Varoquaux's team</li>
+            <li><span class="when">2025</span> Volunteer at Adopt AI, Grand Palais, Paris</li>
+            <li><span class="when">2019</span> 50 hours of community volunteering in Arkansas, presenting Pakistani culture and training young girl guides</li>
+            <li><span class="when">2014&ndash;16</span> Student volunteer, Pakistan Girl Guides Association</li>
+          </ul>
+
+          <h3 class="sub-title">Talks and events</h3>
+          <ul class="facts">
+            <li><span class="when">2026</span> Attended MICCAI 2026</li>
+            <li><span class="when">2025</span> Presented Yomix at the Hi! PARIS Summer School</li>
+            <li><span class="when">2025</span> Presented our team's work at AI in Oncology, IHU PRISM, Paris</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+
+    <section class="section" id="outside" aria-labelledby="outside-title">
+      <h2 class="section-title" id="outside-title">Outside the lab</h2>
+      <div class="section-body prose">
+        <p>
+          I play the rubab, the traditional string instrument of Gilgit-Baltistan, and I paint. I speak Urdu and English,
+          and I'm learning French, Spanish and Persian.
+        </p>
+      </div>
+    </section>
 
   </main>
 
 
+  <footer class="contact" id="contact">
+    <div class="contact-inner">
+    <h2 class="contact-title">Let's work together</h2>
+    <p class="contact-lead">I'm glad to talk about medical imaging, cancer AI, health devices or open source.</p>
+    <a class="contact-mail" href="mailto:nisma.amjad@gmail.com">nisma.amjad@gmail.com</a>
+    <ul class="contact-links">
+      <li><a href="https://github.com/Nismamjad1" target="_blank" rel="noopener">GitHub</a></li>
+      <li><a href="https://www.linkedin.com/in/nisma-amjad" target="_blank" rel="noopener">LinkedIn</a></li>
+    </ul>
+    <p class="colophon">&copy; 2026 Nisma Amjad. Based in Paris.</p>
+    </div>
+  </footer>
 
-
-
-
-  <!--
-    - custom js link
-  -->
-  <script src="./assets/js/script.js"></script>
-
-  <!--
-    - ionicon link
-  -->
-  <script type="module" src="https://unpkg.com/ionicons@5.5.2/dist/ionicons/ionicons.esm.js"></script>
-  <script nomodule src="https://unpkg.com/ionicons@5.5.2/dist/ionicons/ionicons.js"></script>
-
+  <script src="./assets/js/site.js"></script>
 </body>
 
 </html>
